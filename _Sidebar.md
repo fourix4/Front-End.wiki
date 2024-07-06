@@ -7,7 +7,7 @@
 - [[🚐 이슈 관리]]
 # 📝 회의록
 <details>
-<summary>🌊 1주차 회의록</summary>
+<summary>1주차 회의록</summary>
 <div markdown="1">
 
 - [[🌿 그라운드 룰 회의]]
@@ -19,6 +19,17 @@
 
 </div>
 </details>
+
+<details>
+<summary>2주차 회의록</summary>
+<div markdown="1">
+
+- [[🚐 이슈 관리]]
+
+</div>
+</details>
+
+
 
 # 🧐 학습과 구현
 # ❓ 기술적 고민
