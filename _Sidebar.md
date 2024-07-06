@@ -6,6 +6,15 @@
 - [[🌳 브랜치 전략]]
 - [[🚐 이슈 관리]]
 # 📝 회의록
+<details>
+<summary>🌊 1주차 회의록</summary>
+<div markdown="1">
+
+
+
+</div>
+</details>
+
 # 🧐 학습과 구현
 # ❓ 기술적 고민
 # 🌼 데일리 스크럼
