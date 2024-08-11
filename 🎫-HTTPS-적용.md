@@ -257,7 +257,7 @@ invalid URL 에러라고 한다.
 
 ![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/7206a908-a24f-498d-8baf-907ce06eec82/3930aff3-8f6c-4d32-af22-882bb43eefe1/Untitled.png)
 
-> 2024/08/07 12:56:16 [error] 144597#144597: *108 connect() failed (111: Connection refused) while connecting to upstream, client: 121.172.210.98, server: [catch-study.kro.kr](http://catch-study.kro.kr/), request: "GET /favicon.ico HTTP/1.1", upstream: "http://127.0.0.1:3000/favicon.ico", host: "[[catch-study.kro.kr](http://catch-study.kro.kr/)](http://catch-study.kro.kr/)", referrer:
+> 2024/08/07 12:56:16 [error] 144597#144597: *108 connect() failed (111: Connection refused) while connecting to upstream, client: 121.172.210.98, server: catch-study.kro.kr, request: "GET /favicon.ico HTTP/1.1", upstream: "http://127.0.0.1:3000/favicon.ico", host: "catch-study.kro.kr", referrer:
 "https://catch-study.kro.kr/"
 > 
 
@@ -299,7 +299,7 @@ Mixed Content란 HTTP 콘텐츠와 HTTPS 콘텐츠가 함께 로드되어 동일
 
 그래서 `tail -f /var/log/nginx/error.log` 로 에러를 확인했다.(파일 마지막 10 라인을 실시간으로 출력)
 
-> 2024/08/08 10:47:00 [error] 150107#150107: *43 open() "/var/www/html/oauthkakao" failed (2: No such file or directory), client: 121.172.210.98, server: [[catch-study.kro.kr](http://catch-study.kro.kr/)](http://catch-study.kro.kr/), request: "GET /oauthkakao?accessToken=[~~~] HTTP/1.1", host: "[[catch-study.kro.kr](http://catch-study.kro.kr/)](http://catch-study.kro.kr/)", referrer: "https://catch-study.kro.kr/"
+> 2024/08/08 10:47:00 [error] 150107#150107: *43 open() "/var/www/html/oauthkakao" failed (2: No such file or directory), client: 121.172.210.98, server: catch-study.kro.kr, request: "GET /oauthkakao?accessToken=[~~~] HTTP/1.1", host: "catch-study.kro.kr", referrer: "https://catch-study.kro.kr/"
 > 
 
 `/var/www/html/oauthkakao` 폴더가 없다는 에러였다.
@@ -314,7 +314,7 @@ Mixed Content란 HTTP 콘텐츠와 HTTPS 콘텐츠가 함께 로드되어 동일
 
 해당 페이지에서 새로고침을 하면 404 Not Found 페이지가 뜬다. 그리고 아래와 같은 에러 로그가 출력된다.
 
-> 2024/08/08 11:19:25 [error] 150107#150107: *74 open() "/var/www/html/login" failed (2: No such file or dir (2: No such file or directory), client: 121.172.210.98, server: catch-study.kro.kHTTP/1.1", host: "catch-r, request: "GET /login HTTP/1.1", host: "[[catch-study.kro.kr](http://catch-study.kro.kr/)](http://catch-study.kro.kr/)"
+> 2024/08/08 11:19:25 [error] 150107#150107: *74 open() "/var/www/html/login" failed (2: No such file or dir (2: No such file or directory), client: 121.172.210.98, server: catch-study.kro.kHTTP/1.1", host: "catch-r, request: "GET /login HTTP/1.1", host: "catch-study.kro.kr]"
 > 
 
 마찬가지로 `/var/www/html/login` 디렉토리를 찾을 수 없기 때문에 발생한 오류이다.
