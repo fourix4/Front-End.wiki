@@ -29,8 +29,34 @@
 </div>
 </details>
 
-
-
 # 🧐 학습과 구현
+<details>
+<summary>2주차</summary>
+<div markdown="1">
+
+- [[🍸 tailwind]]
+- [[⛸️ socket]]
+- [[🎈 OAuth]]
+- [[🌆 React API 계층 분리]]
+- [[🎎 소켓 연결 구현 연습]]
+- [[🧳 JWT 방식 로그인]]
+
+</div>
+</details>
+
+<details>
+<summary>3주차</summary>
+<div markdown="1">
+
+- [[🔑 환경 변수 설정]]
+- [[Nginx]]
+- [[🎍 무한 스크롤 구현]]
+- [[🛝 이미지 슬라이더 구현]]
+- [[⚾ CI 적용]]
+- [[🥎 CD 적용]]
+
+</div>
+</details>
+
 # ❓ 기술적 고민
 # 🌼 데일리 스크럼
