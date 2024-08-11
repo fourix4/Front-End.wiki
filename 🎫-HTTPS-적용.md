@@ -362,26 +362,26 @@ root폴더는 `/var/www/html` 이고 uri는 `/login` 이다. 따라서 `/var/www
 - HTTPS
     - https://www.cloudflare.com/ko-kr/learning/ssl/what-is-https/
     - https://rachel-kwak.github.io/2021/03/08/HTTPS.html
-    - [[https://velog.io/@ajm0718/HTTPS란-무엇인가](https://velog.io/@ajm0718/HTTPS%EB%9E%80-%EB%AC%B4%EC%97%87%EC%9D%B8%EA%B0%80)](https://velog.io/@ajm0718/HTTPS%EB%9E%80-%EB%AC%B4%EC%97%87%EC%9D%B8%EA%B0%80)
+    - [https://velog.io/@ajm0718/HTTPS란-무엇인가](https://velog.io/@ajm0718/HTTPS%EB%9E%80-%EB%AC%B4%EC%97%87%EC%9D%B8%EA%B0%80)
     - https://f-lab.kr/insight/https-and-ssl-tls?gad_source=1&gclid=Cj0KCQjwtsy1BhD7ARIsAHOi4xYUZYPBHKvt8r_AcZ4e8eA3vKl9MjGDFW31Gb61JZ7zJ966YTQdm_EaAkwlEALw_wcB
 - 인증서 발급
     - https://www.vompressor.com/tls1/
 - 인증서 발급, nginx 설정
     - https://velog.io/@haru/certbot
-    - [[https://velog.io/@coastby/Nginx-SSL-적용하기](https://velog.io/@coastby/Nginx-SSL-%EC%A0%81%EC%9A%A9%ED%95%98%EA%B8%B0)](https://velog.io/@coastby/Nginx-SSL-%EC%A0%81%EC%9A%A9%ED%95%98%EA%B8%B0)
+    - [https://velog.io/@coastby/Nginx-SSL-적용하기](https://velog.io/@coastby/Nginx-SSL-%EC%A0%81%EC%9A%A9%ED%95%98%EA%B8%B0)
     - https://hippocode.tistory.com/10
-    - [[https://velog.io/@twkim8548/Nginx에서-SSL-적용해서-Https-로-접속-되게-해볼까](https://velog.io/@twkim8548/Nginx%EC%97%90%EC%84%9C-SSL-%EC%A0%81%EC%9A%A9%ED%95%B4%EC%84%9C-Https-%EB%A1%9C-%EC%A0%91%EC%86%8D-%EB%90%98%EA%B2%8C-%ED%95%B4%EB%B3%BC%EA%B9%8C)](https://velog.io/@twkim8548/Nginx%EC%97%90%EC%84%9C-SSL-%EC%A0%81%EC%9A%A9%ED%95%B4%EC%84%9C-Https-%EB%A1%9C-%EC%A0%91%EC%86%8D-%EB%90%98%EA%B2%8C-%ED%95%B4%EB%B3%BC%EA%B9%8C)
+    - [https://velog.io/@twkim8548/Nginx에서-SSL-적용해서-Https-로-접속-되게-해볼까](https://velog.io/@twkim8548/Nginx%EC%97%90%EC%84%9C-SSL-%EC%A0%81%EC%9A%A9%ED%95%B4%EC%84%9C-Https-%EB%A1%9C-%EC%A0%91%EC%86%8D-%EB%90%98%EA%B2%8C-%ED%95%B4%EB%B3%BC%EA%B9%8C)
     - https://narup.tistory.com/240
 - 리버스 프록시 관련
     - https://architectophile.tistory.com/12
     - https://icerabbit.tistory.com/116
-    - [[https://velog.io/@april_5/proxy-웹서버-nginx-reverse-proxy](https://velog.io/@april_5/proxy-%EC%9B%B9%EC%84%9C%EB%B2%84-nginx-reverse-proxy)](https://velog.io/@april_5/proxy-%EC%9B%B9%EC%84%9C%EB%B2%84-nginx-reverse-proxy)
+    - [https://velog.io/@april_5/proxy-웹서버-nginx-reverse-proxy](https://velog.io/@april_5/proxy-%EC%9B%B9%EC%84%9C%EB%B2%84-nginx-reverse-proxy)
     - https://itchipmunk.tistory.com/540
-- 디렉토리 접근 오류 : [[https://velog.io/@suhongkim98/Lets-Encrypted-certbot으로-와일드카드-인증서-발급받기](https://velog.io/@suhongkim98/Lets-Encrypted-certbot%EC%9C%BC%EB%A1%9C-%EC%99%80%EC%9D%BC%EB%93%9C%EC%B9%B4%EB%93%9C-%EC%9D%B8%EC%A6%9D%EC%84%9C-%EB%B0%9C%EA%B8%89%EB%B0%9B%EA%B8%B0)](https://velog.io/@suhongkim98/Lets-Encrypted-certbot%EC%9C%BC%EB%A1%9C-%EC%99%80%EC%9D%BC%EB%93%9C%EC%B9%B4%EB%93%9C-%EC%9D%B8%EC%A6%9D%EC%84%9C-%EB%B0%9C%EA%B8%89%EB%B0%9B%EA%B8%B0)
+- 디렉토리 접근 오류 : [https://velog.io/@suhongkim98/Lets-Encrypted-certbot으로-와일드카드-인증서-발급받기](https://velog.io/@suhongkim98/Lets-Encrypted-certbot%EC%9C%BC%EB%A1%9C-%EC%99%80%EC%9D%BC%EB%93%9C%EC%B9%B4%EB%93%9C-%EC%9D%B8%EC%A6%9D%EC%84%9C-%EB%B0%9C%EA%B8%89%EB%B0%9B%EA%B8%B0)
 - nginx 에러 로그 확인 : https://annajinee.tistory.com/17
 - Mixed Content : https://play-with.tistory.com/48
 - 404 Not Found 에러
-    - [[https://velog.io/@pinot/nginx-포트포워딩에-대하여-알아보자](https://velog.io/@pinot/nginx-%ED%8F%AC%ED%8A%B8%ED%8F%AC%EC%9B%8C%EB%94%A9%EC%97%90-%EB%8C%80%ED%95%98%EC%97%AC-%EC%95%8C%EC%95%84%EB%B3%B4%EC%9E%90)](https://velog.io/@pinot/nginx-%ED%8F%AC%ED%8A%B8%ED%8F%AC%EC%9B%8C%EB%94%A9%EC%97%90-%EB%8C%80%ED%95%98%EC%97%AC-%EC%95%8C%EC%95%84%EB%B3%B4%EC%9E%90)
+    - [https://velog.io/@pinot/nginx-포트포워딩에-대하여-알아보자](https://velog.io/@pinot/nginx-%ED%8F%AC%ED%8A%B8%ED%8F%AC%EC%9B%8C%EB%94%A9%EC%97%90-%EB%8C%80%ED%95%98%EC%97%AC-%EC%95%8C%EC%95%84%EB%B3%B4%EC%9E%90)
     - https://partnerjun.tistory.com/73
     - https://stackoverflow.com/questions/45858957/deploy-single-page-application-angular-404-not-found-nginx
-    - [[https://velog.io/@seesaw/Nginx를-통한-SPA-앱-배포-시-주의-및-설정법-404-핸들링](https://velog.io/@seesaw/Nginx%EB%A5%BC-%ED%86%B5%ED%95%9C-SPA-%EC%95%B1-%EB%B0%B0%ED%8F%AC-%EC%8B%9C-%EC%A3%BC%EC%9D%98-%EB%B0%8F-%EC%84%A4%EC%A0%95%EB%B2%95-404-%ED%95%B8%EB%93%A4%EB%A7%81)](https://velog.io/@seesaw/Nginx%EB%A5%BC-%ED%86%B5%ED%95%9C-SPA-%EC%95%B1-%EB%B0%B0%ED%8F%AC-%EC%8B%9C-%EC%A3%BC%EC%9D%98-%EB%B0%8F-%EC%84%A4%EC%A0%95%EB%B2%95-404-%ED%95%B8%EB%93%A4%EB%A7%81)
+    - [https://velog.io/@seesaw/Nginx를-통한-SPA-앱-배포-시-주의-및-설정법-404-핸들링](https://velog.io/@seesaw/Nginx%EB%A5%BC-%ED%86%B5%ED%95%9C-SPA-%EC%95%B1-%EB%B0%B0%ED%8F%AC-%EC%8B%9C-%EC%A3%BC%EC%9D%98-%EB%B0%8F-%EC%84%A4%EC%A0%95%EB%B2%95-404-%ED%95%B8%EB%93%A4%EB%A7%81)
