@@ -225,8 +225,8 @@ on:
   workflow_dispatch:
     ...
 
-**permissions:
-  contents: write**
+  permissions:
+  contents: write
 
 jobs:
   build:
