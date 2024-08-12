@@ -60,4 +60,5 @@
 
 # ❓ 기술적 고민
 # 🚧 Trouble Shooting
+- [[🚧 Trouble Shooting]]
 # 🌼 데일리 스크럼
