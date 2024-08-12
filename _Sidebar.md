@@ -75,7 +75,7 @@
 <details>
 <summary>7주차</summary>
 <div markdown="1">
-
+- [[🎫 HTTPS 적용]]
 </div>
 </details>
 
