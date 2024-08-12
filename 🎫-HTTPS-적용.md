@@ -201,11 +201,11 @@ HTTPS를 적용하기 전에는 안전하지 않다는 문구가 떠있었다.
 
 HTTPS를 적용한 후에는 안전하지 않다는 문구가 사라졌다.
 
-
+![image](https://github.com/user-attachments/assets/ec35323b-0bb0-4b08-a57c-c7ebbb48548f)
 
 또 이전에는 lighthouse에서 ‘권장사항’ 항목에서 매우 낮은 점수가 나왔는데,
 
-
+![image](https://github.com/user-attachments/assets/95611f20-da43-4196-b2b4-e446dbf9f847)
 
 HTTPS를 적용한 후 100점을 받을 수 있었다.
 
@@ -215,7 +215,7 @@ HTTPS를 적용한 후 100점을 받을 수 있었다.
 
 ### **문제**
 
-
+![image](https://github.com/user-attachments/assets/70058069-977c-45a0-baf2-f398e849d5fd)
 
 `/etc/letsencrypt/live/` 디렉토리가 접근되지 않았다.
 
@@ -229,7 +229,7 @@ HTTPS를 적용한 후 100점을 받을 수 있었다.
 
 ### **문제**
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/7206a908-a24f-498d-8baf-907ce06eec82/e0fbaeff-dcc6-4070-931d-64a21d13e7df/Untitled.png)
+![image](https://github.com/user-attachments/assets/95eb8633-f16a-417a-ab42-735f77424a0b)
 
 > Job for nginx.service failed because the control process exited with error code. See "systemctl status nginx.service" and "journalctl -xeu nginx.service" for details.
 > 
@@ -251,11 +251,11 @@ invalid URL 에러라고 한다.
 
 ### **문제**
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/7206a908-a24f-498d-8baf-907ce06eec82/7257216c-76e1-46b9-a0b0-24c9838c9263/Untitled.png)
+![image](https://github.com/user-attachments/assets/de8a8b1d-b8d9-40b1-84c3-4700809a9ded)
 
 마찬가지로 `proxy_pass` 를 잘못 적은 경우 발생했던 오류였다. `proxy_pass` 를 `localhost:3000` 으로 적고 nginx를 재시작했더니 502 Bad Gateway 페이지가 떴다.
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/7206a908-a24f-498d-8baf-907ce06eec82/3930aff3-8f6c-4d32-af22-882bb43eefe1/Untitled.png)
+![image](https://github.com/user-attachments/assets/0a5a5bf9-707b-4322-bdc8-453125bcbdf9)
 
 > 2024/08/07 12:56:16 [error] 144597#144597: *108 connect() failed (111: Connection refused) while connecting to upstream, client: 121.172.210.98, server: catch-study.kro.kr, request: "GET /favicon.ico HTTP/1.1", upstream: "http://127.0.0.1:3000/favicon.ico", host: "catch-study.kro.kr", referrer:
 "https://catch-study.kro.kr/"
@@ -273,7 +273,7 @@ invalid URL 에러라고 한다.
 
 ### 문제
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/7206a908-a24f-498d-8baf-907ce06eec82/9479c2de-8c31-480a-9360-47778ef11ed4/Untitled.png)
+![image](https://github.com/user-attachments/assets/3da5ba0a-c132-4daa-9d33-ecdca5fc3701)
 
 모든 설정 파일을 입력하고 nginx를 재시작한 후, 요청했을 때 발생한 문제이다.
 
@@ -291,7 +291,7 @@ Mixed Content란 HTTP 콘텐츠와 HTTPS 콘텐츠가 함께 로드되어 동일
 
 ### 문제
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/7206a908-a24f-498d-8baf-907ce06eec82/8a83ba8f-d856-462a-878e-8520da1a7b2c/Untitled.png)
+![image](https://github.com/user-attachments/assets/bf58dd0c-4b65-4bb5-beac-c5617836c012)
 
 이 프로젝트는 카카오 로그인 후 `/oauthkakao` 페이지로 라우팅된다. 하지만 이 페이지에서 404 Not Found 페이지가 떴다. 주소를 보면 accessToken은 잘 가져오는 것을 볼 수 있다. 서버 문제는 아니고 nginx 문제 같다고 생각했다.
 
@@ -306,11 +306,11 @@ Mixed Content란 HTTP 콘텐츠와 HTTPS 콘텐츠가 함께 로드되어 동일
 
 이 프로젝트는 SPA라 `/var/www/html` 에 `index.html` 파일 하나밖에 없다. 하지만 nginx는 정적 파일 호스팅을 기본적으로 지원하지 않기 때문에 `/oauthkakao` 같은 path가 붙으면 `/var/www/html/oauthkakao` 폴더에서 `index.html` 파일을 찾고 있었던 것이다. 하지만 `/var/www/html/oauthkakao` 라는 디렉토리를 찾을 수 없기 때문에 `No such file or directory` 에러가 발생했다.
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/7206a908-a24f-498d-8baf-907ce06eec82/e672e0e1-6924-47ca-a92a-9f96089001c1/Untitled.png)
+![image](https://github.com/user-attachments/assets/7af93d0c-2eab-4a87-9ae2-47d4462f42d4)
 
 로그인 버튼을 눌러 라우팅 했을 때 로그인 페이지로 잘 이동하지만
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/7206a908-a24f-498d-8baf-907ce06eec82/feaa556c-f959-413b-9cc3-17e5be7b7cb5/Untitled.png)
+![image](https://github.com/user-attachments/assets/29360b83-143e-4dd8-9140-9ad5298ae2a6)
 
 해당 페이지에서 새로고침을 하면 404 Not Found 페이지가 뜬다. 그리고 아래와 같은 에러 로그가 출력된다.
 
