@@ -59,4 +59,5 @@
 </details>
 
 # ❓ 기술적 고민
+# 🚧 Trouble Shooting
 # 🌼 데일리 스크럼
