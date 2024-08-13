@@ -84,4 +84,33 @@
 # ❓ 기술적 고민
 # 🚧 Trouble Shooting
 - [[🚧 Trouble Shooting]]
+
 # 🌼 데일리 스크럼
+
+<details>
+<summary>1주차</summary>
+<div markdown="1">
+
+<details>
+<summary>2주차</summary>
+<div markdown="1">
+
+<details>
+<summary>3주차</summary>
+<div markdown="1">
+
+<details>
+<summary>4주차</summary>
+<div markdown="1">
+
+<details>
+<summary>5주차</summary>
+<div markdown="1">
+
+<details>
+<summary>6주차</summary>
+<div markdown="1">
+
+<details>
+<summary>7주차</summary>
+<div markdown="1">
