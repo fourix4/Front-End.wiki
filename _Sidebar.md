@@ -29,6 +29,8 @@
 </div>
 </details>
 
+# 🗨️ 의사결정
+
 # 🧐 학습과 구현
 <details>
 <summary>2주차</summary>
