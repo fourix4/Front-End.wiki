@@ -61,7 +61,12 @@
 </div>
 </details>
 
-# ❓ 기술적 고민
+# ❓ 리팩토링, 개선
+- [[🚥 axios response interceptor 보수 ‐ 에러 핸들링]]
+- [[⛱️ 무한 스크롤 hook으로 분리]]
+- [[💿 Github Actions 의존성 모듈 설치 캐시]]
+- [[📏 반응형 웹]]
+
 # 🚧 Trouble Shooting
 - [[🚧 Trouble Shooting]]
 
