@@ -69,6 +69,7 @@
 - [[💿 Github Actions 의존성 모듈 설치 캐시]]
 - [[📏 반응형 웹]]
 - [[🎆 LCP 개선]]
+- [[🔨 채팅 스크롤 UX 개선]]
 
 # 🚧 Trouble Shooting
 - [[🚧 Trouble Shooting]]
