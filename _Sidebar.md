@@ -49,6 +49,8 @@
 <summary>6주차</summary>
 <div markdown="1">
 
+- [[🌐 구글 로그인]]
+
 </div>
 </details>
 
