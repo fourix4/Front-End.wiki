@@ -42,6 +42,8 @@
 <summary>5주차</summary>
 <div markdown="1">
 
+- [[🏛️ 채팅 자동 스크롤]]
+
 </div>
 </details>
 
@@ -50,6 +52,7 @@
 <div markdown="1">
 
 - [[🌐 구글 로그인]]
+- [[🎃 채팅 구현]]
 
 </div>
 </details>
