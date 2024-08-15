@@ -58,6 +58,7 @@
 <summary>7주차</summary>
 <div markdown="1">
 
+- [[🥱 React lazy와 Suspense]]
 - [[🎫 HTTPS 적용]]
 
 </div>
@@ -68,6 +69,7 @@
 - [[⛱️ 무한 스크롤 hook으로 분리]]
 - [[💿 Github Actions 의존성 모듈 설치 캐시]]
 - [[📏 반응형 웹]]
+- [[💀 스켈레톤 UI]]
 - [[🎆 LCP 개선]]
 - [[🔨 채팅 스크롤 UX 개선]]
 
