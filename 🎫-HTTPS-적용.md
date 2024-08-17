@@ -120,7 +120,7 @@ Nginx 설정 파일에서 리다이렉트 처리를해줘야 한다.
             root /var/www/html;
             index index.html index.htm;
     
-            # 라우팅을 위해 추가
+            # 라우팅을 위해 추가(트러블 슈팅 5번 참고)
             location / {
                     try_files $uri $uri/ /index.html;
             }
