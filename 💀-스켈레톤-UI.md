@@ -11,6 +11,7 @@
 # lazy와 Suspense
 
 스켈레톤 UI를 적용하기 위해 React의 lazy함수와 Suspense를 이용할 것이다. 이에 대한 학습 내용은 따로 정리해두었다.
+[[🥱 React lazy와 Suspense]]
 
 # 스켈레톤 UI 적용하기
 
