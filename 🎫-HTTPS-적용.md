@@ -111,7 +111,7 @@ Nginx 설정 파일에서 리다이렉트 처리를해줘야 한다.
             listen 443 ssl;
             server_name catch-study.kro.kr www.catch-study.kro.kr;
     
-    	    # SSL 인증서 적용
+            # SSL 인증서 적용
             ssl_certificate /etc/letsencrypt/live/catch-study.kro.kr/fullchain.pem;
             ssl_certificate_key /etc/letsencrypt/live/catch-study.kro.kr/privkey.pem;
             include /etc/letsencrypt/options-ssl-nginx.conf;
@@ -120,12 +120,12 @@ Nginx 설정 파일에서 리다이렉트 처리를해줘야 한다.
             root /var/www/html;
             index index.html index.htm;
     
-    	    # 라우팅을 위해 추가
+            # 라우팅을 위해 추가
             location / {
                     try_files $uri $uri/ /index.html;
             }
     
-    	    # /api로 시작하는 path로 접근할 때 API 서버 주소에 접근하도록 설정
+            # /api로 시작하는 path로 접근할 때 API 서버 주소에 접근하도록 설정
             location /api {
                     proxy_pass [API 배포 서버주소];
                     proxy_set_header Host $host;
@@ -334,9 +334,9 @@ server {
         root /var/www/html;
         index index.html index.htm;
 
-        **location / {
+        location / {
                 try_files $uri $uri/ /index.html;
-        }**
+        }
 
         location /api {
                 proxy_pass [API 서버 주소];
